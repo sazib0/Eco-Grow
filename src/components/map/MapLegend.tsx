@@ -1,4 +1,3 @@
-import React from 'react';
 import { TreeIcon, DurstIcon } from './MapIcons';
 
 export default function MapLegend() {

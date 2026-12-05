@@ -1,6 +1,5 @@
-import React from 'react';
 import { LocationType } from '../../types/location';
-import { getIconByType } from './MapIcons';
+import { DurstIcon, TreeIcon } from './MapIcons';
 
 interface MapMarkerProps {
   type: LocationType;
@@ -20,7 +19,9 @@ export default function MapMarker({ type, location, count, contributor, date, x,
     >
       <div className="relative">
         <div className={`p-2 rounded-full ${type === 'tree' ? 'bg-green-500' : 'bg-yellow-500'} cursor-pointer transform hover:scale-110 transition-transform duration-200`}>
-          {getIconByType(type, "h-6 w-6 text-white")}
+          {type === 'tree'
+            ? <TreeIcon className="h-6 w-6 text-white" />
+            : <DurstIcon className="h-6 w-6 text-white" />}
         </div>
         
         <div className="absolute left-1/2 bottom-full mb-2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">

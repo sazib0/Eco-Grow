@@ -1,4 +1,3 @@
-import React from 'react';
 import { Trophy, TreeDeciduous, Leaf, Award } from 'lucide-react';
 import type { Contributor } from '../../types/contributor';
 
@@ -22,7 +21,7 @@ export default function ContributorCard({ contributor }: { contributor: Contribu
         <img
           src={contributor.avatar}
           alt={contributor.name}
-          className="w-20 h-20 rounded-full mx-auto mb-4"
+          className="mx-auto mb-4 block aspect-square h-20 w-20 shrink-0 rounded-full object-cover"
         />
         <div className="absolute -top-2 -right-2 bg-green-600 text-white rounded-full w-8 h-8 flex items-center justify-center">
           #{contributor.rank}
